@@ -1,0 +1,19 @@
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.AssemblyInfo.cs
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\DAL.deps.json
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\DAL.runtimeconfig.json
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\DAL.dll
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\DAL.pdb
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.dll
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\refint\DAL.dll
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.pdb
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.genruntimeconfig.cache
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\ref\DAL.dll
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\COMMAN UTILITY.dll
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\COMMAN UTILITY.pdb
+C:\Users\DELL\source\repos\DAL\obj\Debug\net10.0\DAL.csproj.Up2Date
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\DTO.dll
+C:\Users\DELL\source\repos\DAL\bin\Debug\net10.0\DTO.pdb

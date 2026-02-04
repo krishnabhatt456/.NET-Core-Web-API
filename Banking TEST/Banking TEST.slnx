@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../BL/BL.csproj" />
+  <Project Path="../COMMAN UTILITY/COMMAN UTILITY.csproj" />
+  <Project Path="../DAL/DAL.csproj" />
+  <Project Path="../DTO/DTO.csproj" />
+  <Project Path="Banking TEST.csproj" />
+</Solution>

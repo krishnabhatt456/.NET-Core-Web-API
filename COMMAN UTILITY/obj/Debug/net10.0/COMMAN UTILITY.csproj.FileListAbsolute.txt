@@ -1,0 +1,12 @@
+C:\Users\DELL\source\repos\COMMAN UTILITY\bin\Debug\net10.0\COMMAN UTILITY.deps.json
+C:\Users\DELL\source\repos\COMMAN UTILITY\bin\Debug\net10.0\COMMAN UTILITY.dll
+C:\Users\DELL\source\repos\COMMAN UTILITY\bin\Debug\net10.0\COMMAN UTILITY.pdb
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\COMMAN UTILITY.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\COMMAN UTILITY.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\COMMAN UTILITY.AssemblyInfo.cs
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\COMMAN UTILITY.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\COMMAN UTILITY.dll
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\refint\COMMAN UTILITY.dll
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\COMMAN UTILITY.pdb
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\ref\COMMAN UTILITY.dll
+C:\Users\DELL\source\repos\COMMAN UTILITY\obj\Debug\net10.0\COMMAN UTILITY.csproj.AssemblyReference.cache
